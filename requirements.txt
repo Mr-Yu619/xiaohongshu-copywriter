@@ -1,0 +1,8 @@
+streamlit>=1.30.0
+pydantic>=2.0.0
+zhipuai
+requests
+python-dotenv
+prompt_toolkit
+rich
+pymilvus>=2.4.0
